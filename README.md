@@ -160,15 +160,4 @@ On the first run the app **creates the `SkillUpDb` database automatically** and 
 * 📢 Digital Marketing Essentials
 * 🧑‍💼 Fiverr & Upwork Profile Mastery
 
----
 
-## 👥 Team
-
-| Name | Registration No. |
-| :--- | :--- |
-| Muhammad Saqib | 2480110 |
-| Ali Jan | 2480103 |
-| Zarnain | 2480123 |
-
-**BSSE – 5A** · Software Engineering Department, SZABIST University Larkana
-Entrepreneurship Fair Project
